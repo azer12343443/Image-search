@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 body{
-    background: #39297b;
+    background: red;
     color: #fff;
 }
 h1{
@@ -80,4 +80,5 @@ form button{
     font-size: 12px;
     text-decoration: none;
     color: #fff;
+
 }
