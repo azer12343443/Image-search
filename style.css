@@ -6,7 +6,7 @@
 }
 body{
     background: #C2A68C;
-    color: #5D866C;
+    color: #F5F5F0;
 }
 h1{
     text-align: center;
@@ -18,7 +18,7 @@ form{
     max-width: 600px;
     margin: auto;
     height: 80px;
-    background: #434989;
+    background: #C2A68C;
     display: flex;
     align-items: center;
     border-radius: 8px;
@@ -29,14 +29,14 @@ form input{
     border: 0;
     outline: 0;
     background: transparent;
-    color: #fff;
+    color: black;
     font-size: 18px;
     padding: 0 30px;
 }
 form button{
     padding: 0 40px;
     height: 100%;
-    background: #ff3929;
+    background: #5D866C;
     color: #fff;
     font-size: 18px;
     border: 0;
@@ -83,6 +83,7 @@ form button{
     color: #fff;
 
 }
+
 
 
 
