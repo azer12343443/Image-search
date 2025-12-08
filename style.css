@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 body{
-    background: red;
+    background: #111111;
     color: #fff;
 }
 h1{
@@ -72,6 +72,7 @@ form button{
     height: 230px;
     object-fit: cover;
     border-radius: 5px;
+    border:1px solid gold;
 }
 .watch-link{
     position: fixed;
@@ -82,3 +83,4 @@ form button{
     color: #fff;
 
 }
+
